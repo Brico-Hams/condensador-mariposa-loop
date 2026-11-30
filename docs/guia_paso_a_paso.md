@@ -296,6 +296,7 @@ compila el firmware con g++ y simula una resonancia con 300 pasos de holgura en 
    - Selecciona 40 m. El motor va al preset (19 554 pasos). Retoca con ARRIBA/ABAJO hasta ver la resonancia en el NanoVNA y pulsa *Guardar* en la web (o `g` por serie).
    - Ajusta la **forma del lazo de acoplo** (más redondo/ovalado, más cerca o lejos del tubo) hasta conseguir ROE < 1,5.
    - Repite en 30, 20, 17 y 15 m.
+   - **Caracterización con VNA.** Desconecta el transmisor y mide S11 con el motor parado. Guarda el barrido y la posición del condensador. Repite manteniendo fija la ruta de la bajada y variando solo el acoplo o solo la posición del condensador. Este método de comparación procede del [lazo de onda completa de SARCNET](https://www.sarcnet.org/loop-antenna.html).
 4. **Primer autoajuste con RF**: conecta el puente, pon el equipo en **5 W de portadora** (FM/AM/CW o TUNE) y pulsa TUNE. Tarda 2–15 s. Al terminar, el motor se desconecta (sin ruido ni consumo) y la posición queda guardada.
 5. Sube la potencia poco a poco escuchando si chisporrotea: **nunca por encima de la potencia máxima de la tabla §13**.
 
